@@ -1,6 +1,6 @@
 ### Meldingsprotokoll som fagsystem for politisk behandling(ofte et Sak/Arkiv system) må støtte mottak av `no.ks.fiks.politisk.behandling.klient.v1` og sendes av fagsystem klient
 
-- Hent utvalg `no.ks.fiks.politisk.behandling.klient.hentutvalg.v1`
+- [Hent utvalg](hent-utvalg) `no.ks.fiks.politisk.behandling.klient.hentutvalg.v1`
 - Hent møteplan `no.ks.fiks.politisk.behandling.klient.hentmøteplan.v1`
 - Send utvalgssak `no.ks.fiks.politisk.behandling.klient.sendutvalgssak.v1`
 - Send orienteringssak `no.ks.fiks.politisk.behandling.klient.sendorienteringssak.v1`
