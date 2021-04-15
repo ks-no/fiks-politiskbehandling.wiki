@@ -1,5 +1,6 @@
 ### Meldingsprotokoll som fagsystem for politisk behandling må støtte mottak av `no.ks.fiks.politisk.behandling.avsender.v1`
 
+- Hent utvalg
 - Hent møteplan `no.ks.fiks.politisk.behandling.avsender.hentmøteplan.v1`
 - Send utvalgssak `no.ks.fiks.politisk.behandling.avsender.sendutvalgssak.v1`
 - Send orienteringssak `no.ks.fiks.politisk.behandling.avsender.sendorienteringssak.v1`
