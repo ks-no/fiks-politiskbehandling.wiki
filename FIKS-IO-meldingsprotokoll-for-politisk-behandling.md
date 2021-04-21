@@ -1,3 +1,7 @@
+
+![](https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/Prosess.png)
+
+
 ### Meldingsprotokoll som fagsystem for politisk behandling(ofte et Sak/Arkiv system) må støtte mottak av `no.ks.fiks.politisk.behandling.klient.v1` og sendes av fagsystem klient
 
 - [Hent utvalg](hent-utvalg) `no.ks.fiks.politisk.behandling.klient.hentutvalg.v1`
