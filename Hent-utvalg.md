@@ -2,7 +2,7 @@
 
 Meldingstype: `no.ks.fiks.politisk.behandling.klient.hentutvalg.v1`
 
-Json schema: https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/no.ks.fiks.politisk.behandling.hentutvalg.v1.schema.json
+Json schema: Ingen skjema og selve meldingen er tom da alle utvalg returneres
 
 Forventet resultat: [Resultat utvalg](Resultat-utvalg) (svar fra hent utvalg) `no.ks.fiks.politisk.behandling.tjener.resultatutvalg.v1`
 
