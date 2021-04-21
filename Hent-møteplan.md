@@ -5,9 +5,7 @@ Json schema:  https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/
 
 Eksempel melding: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eksempelklienter/ks.fiks.io.eplansak.utvalg.sample/ks.fiks.io.eplansak.sample/sampleHentM%C3%B8teplan.json
 
-Forventet resultat: `no.ks.fiks.politisk.behandling.tjener.resultatmøteplan.v1`
-
-Eksempel resultat: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eksempelklienter/ks.fiks.io.politiskbehandling.sample/ks.fiks.io.politiskbehandling.sample/sampleResultat.json
+Forventet resultat: `no.ks.fiks.politisk.behandling.tjener.resultatmøteplan.v1` 
 
 Tilbakemelding kan også være:
 - `no.ks.fiks.politisk.behandling.feil.v1` ved feil som gjør at en ikke kan levere resultat melding
