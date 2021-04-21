@@ -4,6 +4,8 @@ Meldingstype: `no.ks.fiks.politisk.behandling.tjener.sendvedtakfrautvalg.v1`
 
 Json schema: https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/no.ks.fiks.politisk.behandling.sendvedtakfrautvalg.v1.schema.json
 
+Eksempel: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eksempelklienter/ks.fiks.io.politiskbehandling.sample/ks.fiks.io.politiskbehandling.sample/sampleSendeVedtakFraUtvalg.json
+
 Forventet resultat: `no.ks.fiks.politisk.behandling.mottatt.v1`
 
 Tilbakemelding kan også være:
