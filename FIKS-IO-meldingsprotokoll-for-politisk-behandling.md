@@ -8,9 +8,9 @@
 
 ### Meldingsprotokoll som fagsystem klient(som feks ePlansak og eByggesak systemer) for politisk behandling må støtte mottak av `no.ks.fiks.politisk.behandling.tjener.v1` og sendes av fagsystem for politisk behandling
 
-- Resultat utvalg (svar fra hent utvalg) `no.ks.fiks.politisk.behandling.tjener.resultatutvalg.v1`
-- Resultat møteplan (svar fra hent møteplan) `no.ks.fiks.politisk.behandling.tjener.resultatmøteplan.v1`
-- Sende vedtak fra utvalg (svar fra send utvalgssak) `no.ks.fiks.politisk.behandling.tjener.sendevedtakfrautvalg.v1`
+- [Resultat utvalg](Resultat-utvalg) (svar fra hent utvalg) `no.ks.fiks.politisk.behandling.tjener.resultatutvalg.v1`
+- [Resultat møteplan](Resultat-møteplan) (svar fra hent møteplan) `no.ks.fiks.politisk.behandling.tjener.resultatmøteplan.v1`
+- [Sende vedtak fra utvalg](Sende-vedtak-fra-utvalg) (svar fra send utvalgssak) `no.ks.fiks.politisk.behandling.tjener.sendevedtakfrautvalg.v1`
 
 ### Meldingsprotokoll som eInnsyn må støtte mottak av `no.ks.fiks.politisk.behandling.eInnsyn.v1` og sendes av fagsystem for politisk behandling
 
