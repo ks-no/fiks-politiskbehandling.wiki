@@ -3,8 +3,8 @@
 - [Hent utvalg](hent-utvalg) `no.ks.fiks.politisk.behandling.klient.hentutvalg.v1`
 - [Hent møteplan](Hent-møteplan) `no.ks.fiks.politisk.behandling.klient.hentmøteplan.v1`
 - [Send utvalgssak](Send-utvalgssak) `no.ks.fiks.politisk.behandling.klient.sendutvalgssak.v1`
-- Send orienteringssak `no.ks.fiks.politisk.behandling.klient.sendorienteringssak.v1`
-- Send delegert vedtak `no.ks.fiks.politisk.behandling.klient.senddelegertvedtak.v1`
+- [Send orienteringssak](Send-orienteringssak) `no.ks.fiks.politisk.behandling.klient.sendorienteringssak.v1`
+- [Send delegert vedtak](Send-delegert-vedtak) `no.ks.fiks.politisk.behandling.klient.senddelegertvedtak.v1`
 
 ### Meldingsprotokoll som fagsystem klient(som feks ePlansak og eByggesak systemer) for politisk behandling må støtte mottak av `no.ks.fiks.politisk.behandling.tjener.v1` og sendes av fagsystem for politisk behandling
 
