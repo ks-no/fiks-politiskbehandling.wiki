@@ -4,6 +4,8 @@ Meldingstype: `no.ks.fiks.politisk.behandling.klient.sendutvalgssak.v1`
 
 Json schema: https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/no.ks.fiks.politisk.behandling.sendutvalgssak.v1.schema.json
 
+Eksempel: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eksempelklienter/ks.fiks.io.eplansak.utvalg.sample/ks.fiks.io.eplansak.sample/sampleSendeUtvalgssak.json
+
 Forventet resultat: `no.ks.fiks.politisk.behandling.mottatt.v1`
 
 Tilbakemelding kan også være:
