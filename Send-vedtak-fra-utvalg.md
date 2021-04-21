@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/SendVedtakFraUtvalg.png)
+![](https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/SendVedtakFraPolitiskBehandling.png)
 
 Meldingstype: `no.ks.fiks.politisk.behandling.tjener.sendvedtakfrautvalg.v1`
 
