@@ -1,8 +1,8 @@
 ![](https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/SendeDelegertVedtak.png)
 
-Meldingstype: `no.ks.fiks.politisk.behandling.klient.senddelegertvedtak.v1`
+Meldingstype: `no.ks.fiks.politisk.behandling.klient.sendedelegertvedtak.v1`
 
-Json schema: https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/no.ks.fiks.politisk.behandling.senddelegertvedtak.v1.schema.json
+Json schema: https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/no.ks.fiks.politisk.behandling.sendedelegertvedtak.v1.schema.json
 
 Forventet resultat: `no.ks.fiks.politisk.behandling.mottatt.v1`
 
