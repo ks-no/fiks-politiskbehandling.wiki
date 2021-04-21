@@ -10,5 +10,5 @@ Eksempel melding: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eks
 Forventet resultat: `no.ks.fiks.politisk.behandling.tjener.resultatmøteplan.v1` [Resultat møteplan](Resultat-møteplan)
 
 Tilbakemelding kan også være:
-- `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på strukturen
-- `no.ks.fiks.kvittering.serverfeil.v1` ved feil som gjør at en ikke kan levere resultat melding
+- `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på struktur i forespørsel fra klient
+- `no.ks.fiks.kvittering.serverfeil.v1` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
