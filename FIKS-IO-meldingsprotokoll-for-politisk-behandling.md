@@ -18,6 +18,7 @@
 
 ### Meldingsprotokoll som eInnsyn må støtte mottak av `no.ks.fiks.politisk.behandling.eInnsyn.v1` og sendes av fagsystem for politisk behandling
 
-- Send utvalgssak til eInnsyn `no.ks.fiks.politisk.behandling.eInnsyn.sendutvalgssak.v1`
 - Send møteplan til eInnsyn `no.ks.fiks.politisk.behandling.eInnsyn.sendmøteplan.v1`
+- Send utvalgssak til eInnsyn `no.ks.fiks.politisk.behandling.eInnsyn.sendutvalgssak.v1`
+- Send møtedokumenter (agenda, innkalling, protokoll, referanse til dokumenter)
 - Send vedtak til eInnsyn `no.ks.fiks.politisk.behandling.eInnsyn.sendvedtak.v1`
