@@ -1,6 +1,7 @@
 
 ![](https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/Prosess.png)
 
+Alle meldinger må ha json fila som første fil i meldingen. Fila må ha filnavn som ender på .json.
 
 ### Meldingsprotokoll som fagsystem for politisk behandling(ofte et Sak/Arkiv system) må støtte mottak av `no.ks.fiks.politisk.behandling.klient.v1` og sendes av fagsystem klient
 
