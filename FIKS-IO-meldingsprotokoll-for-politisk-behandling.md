@@ -21,5 +21,5 @@ Alle meldinger må ha json fila som første fil i meldingen. Fila må ha filnavn
 
 - [Send møteplan til eInnsyn](Send-møteplan-til-einnsyn) `no.ks.fiks.politisk.behandling.eInnsyn.sendmøteplan.v1`
 - [Send utvalgssaker til eInnsyn](Send-utvalgssaker-til-einnsyn) `no.ks.fiks.politisk.behandling.eInnsyn.sendutvalgssaker.v1`
-- [Send møtedokumenter](Send-møtedokumenter) (agenda, innkalling, protokoll, referanse til dokumenter)
+- Send møtedokumenter (agenda, innkalling, protokoll, referanse til dokumenter)
 - [Send vedtak til eInnsyn](Send-vedtak-til-einnsyn) `no.ks.fiks.politisk.behandling.eInnsyn.sendvedtak.v1`
