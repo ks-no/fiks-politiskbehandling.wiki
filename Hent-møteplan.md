@@ -1,9 +1,9 @@
 
-![](https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/HentM%C3%B8teplan.png)
+![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/Dokumentasjon/HentM%C3%B8teplan.png)
 
 Meldingstype: `no.ks.fiks.politisk.behandling.klient.hentmøteplan.v1`
 
-Json schema:  https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/no.ks.fiks.politisk.behandling.hentm%C3%B8teplan.v1.schema.json
+Json schema:  https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Schema/no.ks.fiks.politisk.behandling.hentmoteplan.v1.schema.json
 
 Eksempel melding: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eksempelklienter/ks.fiks.io.eplansak.utvalg.sample/ks.fiks.io.eplansak.sample/sampleHentM%C3%B8teplan.json
 
