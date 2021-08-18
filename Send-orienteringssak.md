@@ -8,7 +8,7 @@ Eksempel: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eksempelkli
 
 Forventet resultat: `no.ks.fiks.politisk.behandling.mottatt.v1`
 
-Meldingstypene for politisk behandling er definert og tilgjengelig i [fiks-politiskbehandling-client-dotnet](https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Models/PolitiskBehandlingMeldingTypeV1.cs) og som nuget pakken for .net [KS.Fiks.IO.Politisk.Behandling.Client](nuget.org/packages/KS.Fiks.IO.Politisk.Behandling.Client/)
+Meldingstypene for politisk behandling er definert og tilgjengelig i [fiks-politiskbehandling-client-dotnet](https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Models/PolitiskBehandlingMeldingTypeV1.cs) og som nuget pakken for .net [KS.Fiks.IO.Politisk.Behandling.Client](https://www.nuget.org/packages/KS.Fiks.IO.Politisk.Behandling.Client/)
 
 Tilbakemelding kan også være:
 - `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på struktur i forespørsel fra klient
