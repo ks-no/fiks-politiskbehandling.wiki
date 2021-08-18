@@ -12,3 +12,5 @@ Forventet resultat: `no.ks.fiks.politisk.behandling.tjener.resultatmøteplan.v1`
 Tilbakemelding kan også være:
 - `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på struktur i forespørsel fra klient
 - `no.ks.fiks.kvittering.serverfeil.v1` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
+
+Feilmeldingstypene finnes tilgjengelig i [fiks-io-client-dotnet](https://github.com/ks-no/fiks-io-client-dotnet/blob/master/KS.Fiks.IO.Client/Models/Feilmelding/FeilmeldingMeldingTypeV1.cs) pakken og [fiks-io-klient-java](https://github.com/ks-no/fiks-io-klient-java/blob/master/src/main/java/no/ks/fiks/io/client/model/feilmelding/FeilmeldingMeldingTypeV1.java) pakken.
