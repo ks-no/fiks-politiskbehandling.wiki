@@ -3,15 +3,13 @@
 
 Meldingstype: `no.ks.fiks.politisk.behandling.klient.hentmøteplan.v1`.
 
-Tilgjengelig som meldingstype i [fiks-politiskbehandling-client-dotnet](https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Models/PolitiskBehandlingMeldingTypeV1.cs)
-
 Json schema:  https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Schema/no.ks.fiks.politisk.behandling.hentmoteplan.v1.schema.json
 
 Eksempel melding: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eksempelklienter/ks.fiks.io.eplansak.utvalg.sample/ks.fiks.io.eplansak.sample/sampleHentM%C3%B8teplan.json
 
 Forventet resultat: `no.ks.fiks.politisk.behandling.tjener.resultatmøteplan.v1` [Resultat møteplan](Resultat-møteplan)
 
-Tilgjengelig som meldingstype i [fiks-politiskbehandling-client-dotnet](https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Models/PolitiskBehandlingMeldingTypeV1.cs)
+Meldingstypene for politisk behandling er definert og tilgjengelig i [fiks-politiskbehandling-client-dotnet](https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Models/PolitiskBehandlingMeldingTypeV1.cs)
 
 Tilbakemelding kan også være:
 - `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på struktur i forespørsel fra klient
