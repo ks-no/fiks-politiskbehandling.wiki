@@ -9,7 +9,7 @@ Eksempel melding: https://github.com/ks-no/gi-politiskbehandling/blob/master/Eks
 
 Forventet resultat: `no.ks.fiks.politisk.behandling.tjener.resultatmøteplan.v1` [Resultat møteplan](Resultat-møteplan)
 
-Meldingstypene for politisk behandling er definert og tilgjengelig i [fiks-politiskbehandling-client-dotnet](https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Models/PolitiskBehandlingMeldingTypeV1.cs) og som nuget pakken [KS.Fiks.IO.Politisk.Behandling.Client](nuget.org/packages/KS.Fiks.IO.Politisk.Behandling.Client/)
+Meldingstypene for politisk behandling er definert og tilgjengelig i [fiks-politiskbehandling-client-dotnet](https://github.com/ks-no/fiks-politiskbehandling-client-dotnet/blob/main/KS.Fiks.IO.Politisk.Behandling.Client/Models/PolitiskBehandlingMeldingTypeV1.cs) og som nuget pakken for .net [KS.Fiks.IO.Politisk.Behandling.Client](nuget.org/packages/KS.Fiks.IO.Politisk.Behandling.Client/)
 
 Tilbakemelding kan også være:
 - `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på struktur i forespørsel fra klient
