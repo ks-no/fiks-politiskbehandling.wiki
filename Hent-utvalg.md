@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/HentUtvalg.png)
+![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/Dokumentasjon/HentUtvalg.png)
 
 Meldingstype: `no.ks.fiks.politisk.behandling.klient.hentutvalg.v1`
 
