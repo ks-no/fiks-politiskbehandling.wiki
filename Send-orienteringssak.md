@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-politiskbehandling/blob/master/schema/SendOrienteringssak.png)
+![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/Dokumentasjon/SendOrienteringssak.png)
 
 Meldingstype: `no.ks.fiks.politisk.behandling.klient.sendorienteringssak.v1`
 
