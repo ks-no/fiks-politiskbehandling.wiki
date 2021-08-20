@@ -1,3 +1,5 @@
+Utvalgssystem/Politisk behandling system sender vedtak som er gjort i en sak tilbake til fagsystem.
+
 ![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/Dokumentasjon/SendVedtakFraPolitiskBehandling.png)
 
 Meldingstype: `no.ks.fiks.politisk.behandling.tjener.sendvedtakfrautvalg.v1`
