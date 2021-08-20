@@ -1,3 +1,5 @@
+Fagsystemet sender sak som skal behandles i et utvalg
+
 ![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/Dokumentasjon/SendUtvalgssak.png)
 
 Meldingstype: `no.ks.fiks.politisk.behandling.klient.sendutvalgssak.v1`
