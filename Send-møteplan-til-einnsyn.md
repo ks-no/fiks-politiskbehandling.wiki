@@ -1,1 +1,1 @@
-![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/schema/SendM%C3%B8teplaneInnsyn.png)
+![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/Dokumentasjon/SendM%C3%B8teplaneInnsyn.png)
