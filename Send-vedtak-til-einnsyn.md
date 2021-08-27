@@ -1,1 +1,1 @@
-![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/schema/SendVedtakeInnsyn.png)
+![](https://github.com/ks-no/fiks-politiskbehandling/blob/master/Dokumentasjon/SendVedtakeInnsyn.png)
