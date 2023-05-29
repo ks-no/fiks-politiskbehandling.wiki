@@ -1,1 +1,1 @@
-Welcome to the gi-politiskbehandling wiki!
+This has been moved to the new github repo fiks-politisk-behandling-specification wiki [here](https://github.com/ks-no/fiks-politisk-behandling-specification/wiki)
